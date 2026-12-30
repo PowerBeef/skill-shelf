@@ -1,15 +1,81 @@
+<div align="center">
+
+<img src="docs/images/icon.webp" width="128" height="128" alt="">
+
 # Skill Shelf
 
-A small Mac app that shows the skills and plugins Claude Code uses in every project, and keeps them up to date.
+**Every skill and plugin Claude Code uses, on one shelf.**<br>
+See what you have, what it costs, and what needs an update.
+
+<a href="https://github.com/PowerBeef/skill-shelf/releases/latest"><img src="docs/images/download.webp" width="280" alt="Download for Mac"></a>
+
+Free and open source. For macOS 26 or later, on Apple silicon and Intel.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/shelf-dark.webp"><img src="docs/images/shelf-light.webp" width="920" alt="The Skill Shelf window. Ten skills stand on a wooden shelf as books, two of them with a red ribbon. Below them is a shelf of plugins."></picture>
+
+</div>
+
+Skills are easy to collect and easy to lose track of. Each one adds a little to every Claude session, some fall behind the
+repository they came from, and they all sit in a hidden folder. Skill Shelf brings them out. You add, update, edit and remove
+skills in one window, without the terminal, and turn plugins on or off or update them next to your skills.
+
 It works with Claude Code in the terminal and in the Claude desktop app, which share the same skills.
 
-Skill Shelf is an independent project. It isn't made or endorsed by Anthropic.
+## Read the shelf at a glance
 
-- **Add** skills from a GitHub page, a folder, or a `.skill` or `.zip` file. You read what each one says before it goes in.
-- **Update** the skills and plugins that come from a repository, after seeing what changed.
-- **Choose** how Claude may use each skill: On, Name only, When I type it, or Off. Turn plugins on or off.
-- **See the cost**: about how many tokens each one adds to every session, and when it was last used.
-- **Edit** the skills kept only on your Mac, and **remove** the ones you don't need.
+<table>
+<tr>
+<td align="center" valign="bottom" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/thickness-dark.webp"><img src="docs/images/thickness-light.webp" width="88" alt="A thick red book next to a thin paper one"></picture></td>
+<td align="center" valign="bottom" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/cloth-dark.webp"><img src="docs/images/cloth-light.webp" width="75" alt="A red book next to a green one"></picture></td>
+<td align="center" valign="bottom" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/ribbon-dark.webp"><img src="docs/images/ribbon-light.webp" width="60" alt="A blue book with a red ribbon"></picture></td>
+<td align="center" valign="bottom" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/faded-dark.webp"><img src="docs/images/faded-light.webp" width="30" alt="A faded, grey book"></picture></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>Thickness</b><br>How much is inside</td>
+<td align="center" valign="top"><b>Cloth</b><br>Where it comes from. Plain paper is only on your Mac</td>
+<td align="center" valign="top"><b>Ribbon</b><br>An update is waiting</td>
+<td align="center" valign="top"><b>Faded</b><br>Claude can’t pick it</td>
+</tr>
+</table>
+
+## Look inside before you add
+
+Start from a GitHub page, a folder, or a `.skill` or `.zip` file. You read the full text of each skill first, and Skill Shelf
+points out scripts, commands that run by themselves, and tools it may use without asking. Then pick the ones you want.
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/add-dark.webp"><img src="docs/images/add-light.webp" width="750" alt="The Add window for the anthropics/skills repository. Two of its 20 skills are ticked, and the text of algorithmic-art is open, with a note that it contains a script."></picture>
+
+</div>
+
+## See what changed, then update
+
+A ribbon means the repository has something newer. Open the skill to see each change and its date. Update one, or all of them
+at once. If an update would overwrite your own edits, it stops.
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/update-dark.webp"><img src="docs/images/update-light.webp" width="800" alt="The page of the web-design-guidelines skill. Two changes are waiting, each with its description and date, next to an Update button."></picture>
+
+</div>
+
+## Decide how Claude uses each one
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/choose-dark.webp"><img src="docs/images/choose-light.webp" width="800" alt="The page of the release-notes skill, with four settings: On, Name only, When I type it, and Off. It adds about 45 tokens to every session and was used 14 times."></picture>
+
+</div>
+
+| Setting | What Claude does | Adds to every session |
+|---|---|---|
+| **On** | Picks the skill when it fits your request | Its name and description |
+| **Name&nbsp;only** | Sees the name but not the description, so it picks the skill less often | Its name |
+| **When&nbsp;I&nbsp;type&nbsp;it** | Can’t pick it. You type `/` and its name | Nothing |
+| **Off** | Can’t see it, and it’s gone from the `/` menu | Nothing |
+
+You also see how often you used each skill, and when you last did. Plugins turn on and off as a whole.
 
 ## Install
 
@@ -80,3 +146,6 @@ and changes the configuration, and `Sources/SkillShelf` is the interface.
 ## License
 
 [MIT](LICENSE). You may use, change and share it, as long as you keep the copyright notice. It comes with no warranty.
+
+Skill Shelf is an independent project. It isn't made or endorsed by Anthropic. The pictures show an example shelf, and the
+skills and plugins in it belong to their authors.
