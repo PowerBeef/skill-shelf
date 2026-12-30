@@ -40,8 +40,13 @@ to compare them with what you have. The skills and plugins that Claude uses only
 Before each switch, it saves `settings.json` to `skill-shelf-backups` and keeps the latest 20. The app's own preferences, such
 as its window size, are kept where macOS keeps them for every app.
 
-It has no account and collects nothing. It connects to the internet only for the repositories your skills and plugins
-come from: when it opens, to check for updates, and when you add or update something.
+It has no account and collects nothing. It connects to the internet only to:
+
+- reach the repositories your skills and plugins come from, when it checks for updates and when you add or update something
+- ask GitHub for the latest version of Skill Shelf, when it checks for updates. The request says nothing about your skills,
+  and a new version is only offered as a link. Nothing installs by itself.
+
+It checks when it opens and when you press the button.
 
 ## Safety
 
@@ -66,7 +71,8 @@ and changes the configuration, and `Sources/SkillShelf` is the interface.
 - `./build.sh` makes `Skill Shelf.app` in this folder. Give another folder to put it there.
 - `swift test` uses throwaway folders and repositories, never your real ones.
 - `./release.sh` makes a `.dmg` signed with your own Developer ID. Run it without options for a test version.
-- If you share your own version, change `CFBundleIdentifier` in `Support/Info.plist` so the two don't clash.
+- If you share your own version, change `CFBundleIdentifier` in `Support/Info.plist` so the two don't clash, and
+  `SkillShelfRepository` so it looks for new versions in your repository.
 - To try the app on a copy of your configuration: `open --env CLAUDE_CONFIG_DIR=/path/to/a/copy "Skill Shelf.app"`.
   Paths in the copy's `plugins/*.json` must point to the copy too.
 

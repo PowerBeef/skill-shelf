@@ -7,6 +7,7 @@ The first version that anyone can install.
 - Remove skills. Your own go to the Trash. Linked ones only lose the link.
 - Works on Macs without Claude Code or Git, and tells you what is missing when you need it.
 - Runs on Apple silicon and Intel.
+- Tells you when a new version of Skill Shelf is out.
 
 **Better**
 - A repository keeps its color on the shelf when you add or remove others.

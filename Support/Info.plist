@@ -45,5 +45,7 @@
 	<true/>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright © 2026 Patrice Déry. MIT License.</string>
+	<key>SkillShelfRepository</key>
+	<string>PowerBeef/skill-shelf</string>
 </dict>
 </plist>
