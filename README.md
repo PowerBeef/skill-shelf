@@ -13,7 +13,8 @@ Skill Shelf is an independent project. It isn't made or endorsed by Anthropic.
 
 ## Install
 
-1. Open the `.dmg` file and drag Skill Shelf to Applications.
+1. Download the `.dmg` file from the [latest release](https://github.com/PowerBeef/skill-shelf/releases/latest).
+   Open it and drag Skill Shelf to Applications.
 2. Open it. Your skills and plugins are already there.
 
 You need macOS 26 or later, on Apple silicon or Intel.
